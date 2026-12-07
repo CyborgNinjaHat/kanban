@@ -25,7 +25,7 @@
     "lint-staged": "^17.4.1",
     "oxfmt": "^0.66.0",
     "oxlint": "^1.81.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxlint-tsgolint": "^7.0.2009",
     "turbo": "^2.10.12",
     "typescript": "catalog:"
   },
